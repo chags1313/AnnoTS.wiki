@@ -39,10 +39,6 @@ Welcome to the QualAI-Signal wiki!
 
 ![image](https://user-images.githubusercontent.com/61998370/159191361-06ea9568-afa8-470b-9e0a-aedeefd3795f.png)
 
-### View class name
-
-![image](https://user-images.githubusercontent.com/61998370/159191386-e05bcf95-eb1e-4337-a4ee-020d4eb2b93a.png)
-
 ### Drag annotation to area of interest
 
 ![image](https://user-images.githubusercontent.com/61998370/159191402-6611b2a4-e79a-45f4-9562-082983780975.png)
